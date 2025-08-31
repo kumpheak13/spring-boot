@@ -1,0 +1,11 @@
+package com.example.spring_demo.model.repository;
+
+import com.example.spring_demo.model.Product;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.repository.PagingAndSortingRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface ProductRepository extends JpaRepository<Product, Integer> {
+    Product findProductById(Integer id);
+}
